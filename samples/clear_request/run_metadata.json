@@ -1,0 +1,15 @@
+{
+  "run_id": "269bb483cea940548da33b1566e2d4b8",
+  "status": "completed",
+  "generated_at": "2026-12-13T18:35:23.280956+00:00",
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "total_postings": 2,
+  "artifacts": {
+    "transcript": "output\\runs\\269bb483cea940548da33b1566e2d4b8\\transcript.json",
+    "postings": "output\\runs\\269bb483cea940548da33b1566e2d4b8\\postings.json",
+    "analytics": "output\\runs\\269bb483cea940548da33b1566e2d4b8\\analytics.json",
+    "brief_json": "output\\runs\\269bb483cea940548da33b1566e2d4b8\\brief.json",
+    "brief_md": "output\\runs\\269bb483cea940548da33b1566e2d4b8\\brief.md"
+  }
+}

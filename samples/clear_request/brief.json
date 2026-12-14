@@ -1,0 +1,45 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "summary": "This brief covers 2 job posting(s) for Data Analyst in Bangalore. Employer-disclosed salary coverage is 0% of postings, and 12 distinct skill(s) were identified across the sample. The most active employer is Target Corporation (2 posting(s)).",
+  "insights": [
+    {
+      "statement": "2 posting(s) across 1 employer(s) for Data Analyst in Bangalore.",
+      "confidence": "Low",
+      "posting_count": 2,
+      "evidence_note": "Demand insight is based solely on retrieved postings for the requested role and location; no unrelated postings are used."
+    },
+    {
+      "statement": "No salary data is available for any posting.",
+      "confidence": "Low",
+      "posting_count": 0,
+      "evidence_note": "Compensation cannot be benchmarked because every posting omits salary information."
+    },
+    {
+      "statement": "Top skills: Data Analysis (2 posting(s)), Data Analytics (2 posting(s)), Decision Making (2 posting(s)), SQL Server (2 posting(s)), Automation (1 posting(s)), Data Science (1 posting(s)).",
+      "confidence": "Low",
+      "posting_count": 2,
+      "evidence_note": "Each skill is counted at most once per posting; equivalent names are normalized where a safe alias exists."
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Data Analyst",
+    "salary_band_guidance": "No salary data is available; a salary band cannot be recommended for this market.",
+    "lead_skills": [
+      "Data Analysis",
+      "Data Analytics",
+      "Decision Making",
+      "SQL Server",
+      "Automation"
+    ]
+  },
+  "hiring_outlook": {
+    "label": "Hard to fill",
+    "reason": "Only 2 posting(s) found for Data Analyst in Bangalore with low analysis confidence. The outlook is provisional: there is insufficient evidence to reliably determine market demand."
+  },
+  "run_notes": [
+    "LLM skill extraction processed 2 posting(s); 2 had extractable skills from descriptions.",
+    "Brief generated for role='Data Analyst' location='Bangalore'."
+  ],
+  "generated_at": "2026-12-13T18:35:23.279873Z"
+}

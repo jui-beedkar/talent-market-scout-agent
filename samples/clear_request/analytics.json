@@ -1,0 +1,146 @@
+{
+  "total_postings": 2,
+  "recency_counts": {
+    "31-60 days": 2
+  },
+  "top_employers": [
+    {
+      "company": "Target Corporation",
+      "posting_count": 2,
+      "posting_ids": [
+        "youth4work:248693",
+        "youth4work:248694"
+      ]
+    }
+  ],
+  "compensation": {
+    "total_postings": 2,
+    "disclosed_comparable_count": 0,
+    "disclosed_unknown_period_count": 0,
+    "predicted_count": 0,
+    "missing_salary_count": 2,
+    "disclosed_share": 0.0,
+    "disclosed_bands": [],
+    "predicted_bands": [],
+    "notes": []
+  },
+  "top_skills": [
+    {
+      "skill": "Data Analysis",
+      "posting_count": 2,
+      "share_of_postings": 1.0,
+      "variants_merged": [],
+      "posting_ids": [
+        "youth4work:248693",
+        "youth4work:248694"
+      ]
+    },
+    {
+      "skill": "Data Analytics",
+      "posting_count": 2,
+      "share_of_postings": 1.0,
+      "variants_merged": [],
+      "posting_ids": [
+        "youth4work:248693",
+        "youth4work:248694"
+      ]
+    },
+    {
+      "skill": "Decision Making",
+      "posting_count": 2,
+      "share_of_postings": 1.0,
+      "variants_merged": [],
+      "posting_ids": [
+        "youth4work:248693",
+        "youth4work:248694"
+      ]
+    },
+    {
+      "skill": "SQL Server",
+      "posting_count": 2,
+      "share_of_postings": 1.0,
+      "variants_merged": [],
+      "posting_ids": [
+        "youth4work:248693",
+        "youth4work:248694"
+      ]
+    },
+    {
+      "skill": "Automation",
+      "posting_count": 1,
+      "share_of_postings": 0.5,
+      "variants_merged": [],
+      "posting_ids": [
+        "youth4work:248693"
+      ]
+    },
+    {
+      "skill": "Data Science",
+      "posting_count": 1,
+      "share_of_postings": 0.5,
+      "variants_merged": [],
+      "posting_ids": [
+        "youth4work:248694"
+      ]
+    },
+    {
+      "skill": "Econometrics",
+      "posting_count": 1,
+      "share_of_postings": 0.5,
+      "variants_merged": [],
+      "posting_ids": [
+        "youth4work:248693"
+      ]
+    },
+    {
+      "skill": "Evaluation",
+      "posting_count": 1,
+      "share_of_postings": 0.5,
+      "variants_merged": [],
+      "posting_ids": [
+        "youth4work:248694"
+      ]
+    },
+    {
+      "skill": "Governance",
+      "posting_count": 1,
+      "share_of_postings": 0.5,
+      "variants_merged": [],
+      "posting_ids": [
+        "youth4work:248694"
+      ]
+    },
+    {
+      "skill": "Leadership",
+      "posting_count": 1,
+      "share_of_postings": 0.5,
+      "variants_merged": [],
+      "posting_ids": [
+        "youth4work:248694"
+      ]
+    },
+    {
+      "skill": "Optimization",
+      "posting_count": 1,
+      "share_of_postings": 0.5,
+      "variants_merged": [],
+      "posting_ids": [
+        "youth4work:248693"
+      ]
+    },
+    {
+      "skill": "Statistics",
+      "posting_count": 1,
+      "share_of_postings": 0.5,
+      "variants_merged": [],
+      "posting_ids": [
+        "youth4work:248693"
+      ]
+    }
+  ],
+  "sample_limitations": [
+    "No employer-disclosed salaries with known currency and period; compensation insights are limited.",
+    "Location distribution: Bangalore (2).",
+    "Source coverage: youth4work: 2 record(s)."
+  ]
+}

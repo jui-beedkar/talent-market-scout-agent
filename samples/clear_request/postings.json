@@ -1,0 +1,78 @@
+[
+  {
+    "posting_id": "youth4work:248694",
+    "source": "youth4work",
+    "provider_job_id": "248694",
+    "title": "Lead Data Analyst",
+    "company": "Target Corporation",
+    "location": "Bangalore",
+    "country_code": "in",
+    "created_at": "2026-11-09T00:00:00Z",
+    "posted_raw": "2026-11-09",
+    "url": "https://www.cos.youth4work.com/target-corporation/jobs/248694-lead-data-analyst-in-bangalore",
+    "description": "",
+    "category": null,
+    "contract_type": "full-time",
+    "contract_time": null,
+    "experience_years": "8 - 12",
+    "skills": [
+      "SQL Server",
+      "Decision Making",
+      "Evaluation",
+      "Governance",
+      "Data Science"
+    ],
+    "is_government": false,
+    "source_attributions": [
+      {
+        "source": "youth4work",
+        "provider_job_id": "248694",
+        "url": "https://www.cos.youth4work.com/target-corporation/jobs/248694-lead-data-analyst-in-bangalore"
+      }
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": "unknown",
+    "salary_is_predicted": null
+  },
+  {
+    "posting_id": "youth4work:248693",
+    "source": "youth4work",
+    "provider_job_id": "248693",
+    "title": "Sr Data Analyst",
+    "company": "Target Corporation",
+    "location": "Bangalore",
+    "country_code": "in",
+    "created_at": "2026-11-09T00:00:00Z",
+    "posted_raw": "2026-11-09",
+    "url": "https://www.cos.youth4work.com/target-corporation/jobs/248693-sr-data-analyst-in-bangalore",
+    "description": "",
+    "category": null,
+    "contract_type": "full-time",
+    "contract_time": null,
+    "experience_years": "5 - 8",
+    "skills": [
+      "SQL Server",
+      "Automation",
+      "Decision Making",
+      "Econometrics",
+      "Optimization",
+      "Data Analysis",
+      "Statistics"
+    ],
+    "is_government": false,
+    "source_attributions": [
+      {
+        "source": "youth4work",
+        "provider_job_id": "248693",
+        "url": "https://www.cos.youth4work.com/target-corporation/jobs/248693-sr-data-analyst-in-bangalore"
+      }
+    ],
+    "salary_min": null,
+    "salary_max": null,
+    "salary_currency": null,
+    "salary_period": "unknown",
+    "salary_is_predicted": null
+  }
+]

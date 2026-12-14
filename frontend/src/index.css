@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+/* ============================================================================
+   Talent Market Scout — design tokens (Tailwind CSS v4)
+   ----------------------------------------------------------------------------
+   Every semantic token below is declared in the `--color-*` namespace so that
+   Tailwind v4 generates the matching utilities (bg-background, bg-card,
+   text-muted-foreground, border-border, ...).
+
+   Palette rules (commercial talent-intelligence product, not a generic admin
+   dashboard):
+     - Shell:       clean white cards on a very light grey canvas.
+     - Navigation:  deep navy sidebar, white text.
+     - Primary:     indigo for primary actions and selected navigation.
+     - Progress:    teal only, for completed/positive states.
+     - Warning:     amber only, for cautions and limitations.
+     - Error:       red only, for genuine failures.
+   ========================================================================= */
+
+@theme {
+  /* Brand */
+  --color-joveo-navy: #111936;
+  --color-joveo-navy-soft: #1B2547;
+  --color-joveo-indigo: #5246C8;
+  --color-joveo-indigo-hover: #4438B2;
+  --color-joveo-indigo-soft: #EEEDFB;
+  --color-joveo-teal: #0E9C8B;
+  --color-joveo-teal-soft: #E6F5F3;
+  --color-joveo-cyan: #6CBBCB;
+  --color-joveo-amber: #B45309;
+  --color-joveo-amber-soft: #FFF7E8;
+  --color-joveo-amber-border: #F2D9A6;
+  --color-joveo-red: #DC2626;
+  --color-joveo-red-soft: #FEF2F2;
+  --color-joveo-green: #0E9C8B;
+
+  /* Semantic tokens — light application shell */
+  --color-background: #F7F8FA;
+  --color-foreground: #111936;
+  --color-card: #FFFFFF;
+  --color-card-foreground: #111936;
+  --color-popover: #FFFFFF;
+  --color-popover-foreground: #111936;
+
+  /* Primary action = indigo */
+  --color-primary: #5246C8;
+  --color-primary-foreground: #FFFFFF;
+  --color-primary-hover: #4438B2;
+
+  --color-secondary: #F1F3F7;
+  --color-secondary-foreground: #111936;
+  --color-muted: #F1F3F7;
+  --color-muted-foreground: #5B6479;
+
+  /* UI surface accent (hover/focus) — pale indigo so it never competes with
+     teal progress indicators or amber warnings. */
+  --color-accent: #EEEDFB;
+  --color-accent-foreground: #111936;
+
+  --color-destructive: #DC2626;
+  --color-destructive-foreground: #FFFFFF;
+
+  --color-border: #E6E8EF;
+  --color-input: #DFE3EC;
+  --color-ring: #5246C8;
+
+  /* Dark navy sidebar shell */
+  --color-sidebar: #111936;
+  --color-sidebar-foreground: #FFFFFF;
+  --color-sidebar-muted: #AEB8D0;
+  --color-sidebar-accent: #1E2A4E;
+  --color-sidebar-accent-foreground: #FFFFFF;
+  --color-sidebar-primary: #5246C8;
+  --color-sidebar-primary-foreground: #FFFFFF;
+  --color-sidebar-border: #202B4E;
+
+  /* Inter typography */
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, sans-serif;
+}
+
+@layer base {
+  *,
+  ::after,
+  ::before {
+    border-color: var(--color-border);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-feature-settings: "rlig" 1, "calt" 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-sans);
+  }
+}

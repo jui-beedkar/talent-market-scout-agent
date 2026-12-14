@@ -1,0 +1,22 @@
+{
+  "total_postings": 0,
+  "recency_counts": {},
+  "top_employers": [],
+  "compensation": {
+    "total_postings": 0,
+    "disclosed_comparable_count": 0,
+    "disclosed_unknown_period_count": 0,
+    "predicted_count": 0,
+    "missing_salary_count": 0,
+    "disclosed_share": 0.0,
+    "disclosed_bands": [],
+    "predicted_bands": [],
+    "notes": []
+  },
+  "top_skills": [],
+  "sample_limitations": [
+    "Source coverage limitation: one or more providers do not cover the requested market (providers used: youth4work).",
+    "No postings were retrieved for the requested market; no comparative analytics can be computed.",
+    "Source coverage: youth4work: 0 record(s) [coverage limited]."
+  ]
+}

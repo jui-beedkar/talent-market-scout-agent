@@ -1,0 +1,15 @@
+{
+  "run_id": "cc315bf3c91047da953297a7c2140ed1",
+  "status": "completed",
+  "generated_at": "2026-12-13T18:35:25.505091+00:00",
+  "role": "Engineer",
+  "location": "Texas",
+  "total_postings": 0,
+  "artifacts": {
+    "transcript": "output\\runs\\cc315bf3c91047da953297a7c2140ed1\\transcript.json",
+    "postings": "output\\runs\\cc315bf3c91047da953297a7c2140ed1\\postings.json",
+    "analytics": "output\\runs\\cc315bf3c91047da953297a7c2140ed1\\analytics.json",
+    "brief_json": "output\\runs\\cc315bf3c91047da953297a7c2140ed1\\brief.json",
+    "brief_md": "output\\runs\\cc315bf3c91047da953297a7c2140ed1\\brief.md"
+  }
+}

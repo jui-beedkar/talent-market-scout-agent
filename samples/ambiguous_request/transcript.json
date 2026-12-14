@@ -1,0 +1,92 @@
+{
+  "run_id": "cc315bf3c91047da953297a7c2140ed1",
+  "status": "completed",
+  "generated_at": "2026-12-13T18:35:25.505091+00:00",
+  "hiring_request": {
+    "role": "Engineer",
+    "location": "Texas",
+    "seniority": null,
+    "work_mode": "unspecified",
+    "preferred_currency": null,
+    "target_postings": 50
+  },
+  "clarity_assessment": {
+    "is_clear": false,
+    "ambiguities": [
+      "'Engineer' is extremely broad; need a specific engineering discipline (e.g., Software, Mechanical, Civil, Data, etc.).",
+      "'Texas' is a very large state with multiple distinct job markets (Austin, Houston, Dallas-Fort Worth, San Antonio, etc.)."
+    ],
+    "clarifying_questions": [
+      "What specific type of engineering role are you looking for (e.g., Software, Mechanical, Electrical, Civil)?",
+      "Which city or metropolitan area in Texas would you like to target (e.g., Austin, Dallas, Houston)?"
+    ],
+    "reasoning": "Both the role ('Engineer') and the location ('Texas') are too broad to perform an effective, targeted search on job boards."
+  },
+  "clarification_answers": {
+    "discipline": "Software Engineer",
+    "city": "Austin"
+  },
+  "search_plan": {
+    "primary_role": "Software Engineer",
+    "title_variants": [
+      "Software Engineer"
+    ],
+    "location_query": "Austin",
+    "country_code": "us",
+    "max_days_old": 30,
+    "target_postings": 50,
+    "broadening_notes": []
+  },
+  "source_metadata": [
+    {
+      "provider": "youth4work",
+      "page": 1,
+      "page_size": null,
+      "has_more": false,
+      "reported_total": null,
+      "records_retrieved": 0,
+      "pages_fetched": 0,
+      "browse_all": null,
+      "coverage_limited": true,
+      "errors": [
+        "Provider coverage limitation: 'youth4work' covers IN only and does not support requested market 'US' (location='Austin')."
+      ]
+    }
+  ],
+  "errors": [
+    "youth4work: Provider coverage limitation: 'youth4work' covers IN only and does not support requested market 'US' (location='Austin')."
+  ],
+  "run_notes": [
+    "Clarifications applied: discipline: Software Engineer; city: Austin",
+    "youth4work: Provider coverage limitation: 'youth4work' covers IN only and does not support requested market 'US' (location='Austin')."
+  ],
+  "final_result": {
+    "role": "Software Engineer",
+    "location": "Austin",
+    "summary": "No job postings were retrieved for Software Engineer in Austin. Because the market returned zero postings, no salary, skill, or demand analysis can be computed. This brief documents the coverage limitation and recommends verifying the role, location, or provider.",
+    "insights": [
+      {
+        "statement": "No postings retrieved for the requested market.",
+        "confidence": "Low",
+        "posting_count": 0,
+        "evidence_note": "The search returned zero postings, so no market demand, compensation, or skill analysis can be produced."
+      }
+    ],
+    "recommendations": {
+      "suggested_title": "Software Engineer",
+      "salary_band_guidance": "No salary band can be recommended: zero postings were retrieved, so no compensation evidence exists for this market.",
+      "lead_skills": []
+    },
+    "hiring_outlook": {
+      "label": "Hard to fill",
+      "reason": "No job postings were retrieved for Engineer in Texas. The hiring outlook cannot be reliably determined from zero postings and is provisional. Demand may be low, or the requested market may not be covered by the available provider."
+    },
+    "run_notes": [
+      "Clarifications applied: discipline: Software Engineer; city: Austin",
+      "youth4work: Provider coverage limitation: 'youth4work' covers IN only and does not support requested market 'US' (location='Austin').",
+      "Provider coverage limitation recorded for requested market (providers: youth4work).",
+      "Brief generated for role='Software Engineer' location='Austin'."
+    ],
+    "generated_at": "2026-12-13T18:35:25.503843Z"
+  }
+}
